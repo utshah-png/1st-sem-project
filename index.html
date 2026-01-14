@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech & Sustainability Blog</title>
+    <style>
+        /* Modern Academic Palette */
+        :root {
+            --nude-light: #fdfaf6;   /* Linen */
+            --nude-medium: #f4ece4;  /* Sandstone */
+            --tan-accent: #c0a98a;   /* Warm Tan */
+            --bronze: #7c5632;       /* Deep Earth */
+            --charcoal: #3e3a37;     /* Soft Black */
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--nude-light);
+            color: var(--charcoal);
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        /* Top Navigation */
+        nav {
+            background-color: var(--white);
+            padding: 25px;
+            text-align: center;
+            border-bottom: 1.5px solid var(--nude-medium);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--tan-accent);
+            margin: 0 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        /* Layout Container */
+        .blog-container {
+            max-width: 1100px;
+            margin: 45px auto;
+            display: flex;
+            gap: 40px;
+            padding: 0 20px;
+        }
+
+        /* Main Blog Content */
+        main {
+            flex: 3;
+        }
+
+        article {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 4px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-family: 'Georgia', serif;
+            font-size: 2.5rem;
+            color: var(--bronze);
+            margin-bottom: 11px;
+        }
+
+        .post-meta {
+            font-size: 0.85rem;
+            color: #908f8f;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h2 { 
+            color: var(--bronze);
+            border-bottom: 1px solid var(--nude-medium);
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        .effects-flex {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .card {
+            flex: 1;
+            padding: 20px;
+            background: var(--nude-light);
+            border-radius: 5px;
+        }
+
+        /* Sidebar */
+        aside {
+            flex: 1;
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+        }
+
+        .sidebar-box {
+            background: var(--nude-medium);
+            padding: 26px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+
+        .sidebar-box h3 {
+            margin-top: 0;
+            color: var(--bronze);
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+
+        ul {
+            padding-left: 21px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 851px) {
+            .blog-container { flex-direction: column; }
+            aside { position: static; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        
+        <a href="#about">Technology</a>
+        <a href="#sustainability">Sustainability</a>
+        <a href="#community">Community</a>
+    </nav>
+
+    <div class="blog-container">
+        <main>
+            <article id="about">
+                <header>
+                    
+                    <h1>About Technology</h1>
+                </header>
+                
+                <p>Technology refers to the use of scientific knowledge in the production of tools, machines and systems which could help in solving problems and making life of mankind easier. It consists of computers, smartphones, internet, and software devices and machines involved in industries and medical care. Technology assists individuals to save time, enhance precision, and efficiency when carrying out day-to-day activities like communication, learning, shopping, and working.</p>
+
+                
+
+                <div class="effects-flex">
+                    <div class="card">
+                        <h3>Positive effects of technology.</h3>
+                        <p>Life has become quick and easier due to technology. Emails, messaging applications, and video calls have made communication quick, making people worldwide open to one another. Online courses, eBooks, and virtual classes can be accessed by the students in the education field, which makes it more flexible and inclusive. Medical equipment, online booking, and electronic health records have been beneficial to healthcare. The other way in which technology enhances business is that it leads to productivity, saves costs, and generates new jobs in areas relating to technology.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Adverse Effect of Technology.  </h3>
+                        <p>Even though technology is very advantageous, it may create issues when it is used too much. An excessive amount of time on screens may cause eye abuse, unhealthy posture, physical inactivity, and sleep problems. Addiction to social media can have a toll on mental health and decrease physical social life. Some jobs will be lost to automation and machines, and this will result in unemployment within some sectors. Moreover, there are recent problems of data theft, Internet fraud, and privacy loss that are on the rise in the online world. </p>
+                    </div>
+                </div>
+            </article>
+
+            <article id="sustainability">
+                <h2>The role of Technology in increasing the sale of sustainable products. </h2>
+                <p> Technology is very useful in marketing and popularizing environmentally friendly products. Through e-commerce sites, customers are conveniently located globally in terms of eco-friendly products. Digital marketing can be used to create awareness on sustainable living through using tools like social media advertisements, influencer marketing, as well as educational videos. Such technologies as QR codes, blockchain, and online certifications empower consumers to verify the sources of combustible products and environmental impact, which develops trust. Data analytics and AI serve to assist companies in knowing how customers behave, overproduction is lessened, and personalized green advice is made which boosts sales.</p>
+                
+                
+
+                <h2>What is the Reason to Use Environmentally Friendly Products.</h2>
+                <p>Green products are meant to have a minimized impact on the environment. They make materials that are environmentally friendly, consume less energy to be manufactured, and generate minimum waste. The selected products give an opportunity to minimize pollution, save natural resources, and promote ethical labor practices. Sustainable products are also less hazardous to health and are protecting the planet from future generations.
+            </article>
+
+            <article id="community">
+                <h2>Communities, Narratives, & Accomplishments..</h2>
+                <p>Community stories are features that display people, schools, or organizations that have archived successfully embraced sustainable practices. These would be real-life examples that would influence other people to take action and demonstrate that a positive environmental change can be brought about through collective effort.</p> 
+                
+                
+            </article>
+        </main>
+
+        <aside>
+            <div class="sidebar-box">
+                <h3>Interviews with sustainable Brands & Experts.</h3>
+                <p>The interviews with sustainable brands and environmental specialists can help consumers know how eco-friendly products are produced and why this subject is significant. Professionals provide insight into environmental issues and remedies and brands tell how they work sustainably. These interviews foster trust, create knowledge about customers, and responsible buying choices. 
+
+
+                <ul>
+                    
+                
+            </div>
+ 
+            <div class="sidebar-box">
+                <h3>Sustainability Living Tips and Tricks.</h3>
+                <p>Sustainable living does not entail major transformations; little actions are important. Individuals can also minimize wastages through reusing and recycling the same. Reusable bags, bottles, and containers are useful in curbing plastic pollution. Environmental impact is reduced through saving electricity and water. Purchasing products that are green, long-lasting, and not imported helps boost sustainability. It is also a good change to avoid using single-use plastics and make a choice in favor of renewable energy sources.</p> 
+ </aside> 
+            </div>
+       
+    </div>
+
+    <footer style="text-align: center; padding: 35px; color: #aaa; font-size: 0.8rem;">
+        
+    </footer>
+
+</body>
+</html>
